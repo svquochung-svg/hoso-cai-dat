@@ -44,11 +44,13 @@ Hạng A là các hội bắt buộc phải có hướng dẫn mới nhất; h�
 ### Bước 3: tìm tài liệu
 
 Chạy trên máy bạn và có thể lâu. Giữ Claude mở, đừng để máy ngủ. Lần đầu tải thêm khoảng 600 MB.
+Tìm xong, Claude tự rà danh sách (bỏ bài lạc đề, tìm thêm hướng dẫn còn thiếu) rồi mới tải. Bước này Claude làm trong cuộc trò chuyện, nên nhắn `Xem tiến độ` để Claude biết đã tới lượt mình.
 Lỡ tắt Claude thì mở lại, nhắn `Xem tiến độ bệnh …`, máy làm tiếp từ khâu đang dở.
 
 ### Bước 4: bổ sung tài liệu
 
 Nhiều nhà xuất bản chặn tải tự động, nên Claude sẽ liệt kê tài liệu còn thiếu kèm link.
+Phải có **ít nhất một hướng dẫn hạng A đúng bệnh, bản toàn văn**, thì mới điền bảng được.
 
 1. Mở link, tải PDF. Ưu tiên tài liệu hạng A.
 2. Đổi tên file theo mã Claude đưa, VD `N02.pdf`.
@@ -56,7 +58,7 @@ Nhiều nhà xuất bản chặn tải tự động, nên Claude sẽ liệt kê
 4. Nhắn `Tôi đã thêm tài liệu, làm tiếp`.
 
 Phác đồ Bộ Y tế và tài liệu của hội Việt Nam **luôn phải tải tay**, nhận PDF hoặc Word. PDF chụp ảnh (không bôi đen được chữ) thì máy không đọc được, cần bản có chữ.
-Thấy tài liệu lạc đề thì nhắn `Bỏ tài liệu N05, N12`.
+Thấy tài liệu lạc đề thì nhắn `Bỏ tài liệu N05, N12`. Thấy thiếu một hướng dẫn bạn biết thì nhắn `Tìm thêm hướng dẫn … của hội …`.
 
 ### Bước 5–6: điền bảng
 
@@ -79,6 +81,8 @@ File là **bản nháp, phải được bác sĩ duyệt trước khi dùng**. B
 | "Không tải được ruột" | Kiểm mạng, mở lại Claude. Mạng cơ quan có thể chặn github.com |
 | Không thấy ô dán khóa | Settings → Extensions → Hồ sơ tri thức bệnh lý → Configure |
 | Claude trả lời mà không dùng hoso | Nhắn `Dùng công cụ hoso`, kiểm công tắc ở Settings → Extensions |
+| "PubMed đang không trả lời" | Kiểm mạng, khoảng một giờ sau nhắn `Làm tiếp` |
+| Claude báo bài dở từ bản cũ | Nhắn `Làm lại từ đầu`. Thư mục cũ được đổi tên và giữ lại |
 | Khâu tìm tài liệu bị dừng | Nhắn `Làm tiếp` một lần. Vẫn dừng thì gửi người quản trị file `Documents/hoso/<mã bệnh>/tai-lieu/_nhat-ky-chay.txt` |
 
 Khi chụp màn hình để hỏi, che khóa đi.
